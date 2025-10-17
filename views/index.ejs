@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express Docker App</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Вітаємо в Express Docker App!</h1>
+    <div class="info">
+      <p><strong>Статус:</strong> <span class="status">Працює</span></p>
+      <p><strong>Порт:</strong> <%= port %></p>
+      <p><strong>MongoDB:</strong> Підключено</p>
+    </div>
+    <div class="info">
+      <h3>Доступні маршрути:</h3>
+      <ul>
+        <li><a href="/api/health">/api/health</a> - Перевірка стану додатка</li>
+        <li><a href="/api/messages">/api/messages</a> - Отримати всі повідомлення</li>
+        <li>POST /api/messages - Створити нове повідомлення</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
